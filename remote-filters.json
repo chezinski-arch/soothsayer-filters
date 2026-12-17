@@ -1,7 +1,7 @@
 {
   "_readme": "Auto-generated daily by Soothsayer filter updater. Do not edit manually.",
-  "version": "2026-12-16",
-  "updated": "2026-12-16",
+  "version": "2026-12-17",
+  "updated": "2026-12-17",
   "blockDomains": [
     "33across.com",
     "ad.adsrvr.org",
@@ -686,6 +686,7 @@
     "3uoq2upcx3rfcqh6jtywr.cfd",
     "3uz3nno742k8h5t1vnly8.cfd",
     "3vetz.com",
+    "3wibcizhv1ifgpgk.rest",
     "3wr110.net",
     "3xeufcune6f4vciup.cfd",
     "3xyy.com",
@@ -1134,6 +1135,7 @@
     "7me0ssd6.de",
     "7mv57j214eeb4ky5.cfd",
     "7nbebz9jo87v13nn3zexy52h1vc9.cfd",
+    "7neeyfec6lnh5lj3cuutebey6jmvprzol.rest",
     "7nmvn73b484n9e6.cfd",
     "7nt9p4d4.de",
     "7ojze6gy31eprr42y.cfd",
@@ -1158,6 +1160,7 @@
     "83b983em3l53jkr91zrr1.cfd",
     "83c62d9964.com",
     "83cbda598a.com",
+    "83rpbxivjhv6fo5kgy98qw.rest",
     "84302764.xyz",
     "847h7f51.de",
     "84d28a94b3.com",
@@ -1329,6 +1332,7 @@
     "9lwl6rsk.xyz",
     "9pmxhcifexr2xruhzi52zt.cfd",
     "9pub.io",
+    "9qmcggtqywx1krm.cfd",
     "9s4l9nik.de",
     "9t5.me",
     "9tp9jd4p.de",
@@ -1752,6 +1756,7 @@
     "acktontables.com",
     "ackvainly.com",
     "ackzany.com",
+    "aclinicmangyan.cyou",
     "aclktrkr.com",
     "aclokcbpoa.in",
     "aclpbkaabr.com",
@@ -2997,12 +3002,7 @@
     "adslop.link",
     "adslot.com",
     "adslots.com",
-    "adslowezlzadr.space",
-    "adsmarch.online",
-    "adsmarket.com",
-    "adsmart.hk",
-    "adsmart.net",
-    "adsmartracker.com"
+    "adslowezlzadr.space"
   ],
   "youtubeSelectors": {
     "skipButtons": [
