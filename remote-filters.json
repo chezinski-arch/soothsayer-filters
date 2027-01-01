@@ -1,7 +1,7 @@
 {
   "_readme": "Auto-generated daily by Soothsayer filter updater. Do not edit manually.",
-  "version": "2026-12-31",
-  "updated": "2026-12-31",
+  "version": "2027-01-01",
+  "updated": "2027-01-01",
   "blockDomains": [
     "33across.com",
     "ad.adsrvr.org",
@@ -584,6 +584,7 @@
     "30tgh64jp.de",
     "3100056af7.com",
     "31022fabaa.com",
+    "3110299367.com",
     "3115a9099e.com",
     "3120jpllh.de",
     "314gqd3es.de",
@@ -813,6 +814,7 @@
     "4h83ylr5j4y44ehf7ytj6mtr.cfd",
     "4hjctuiy3p9zjb8bz.rest",
     "4info.com",
+    "4iqym5gkornrbkhgj5pw8.rest",
     "4jis50fg.xyz",
     "4jnzhl0d0.com",
     "4k2r37nqc175kk.cfd",
@@ -1259,6 +1261,7 @@
     "88eq7spm.de",
     "89cz84fg8ibw1r8x5l4qm8q.cfd",
     "89f98d087a.com",
+    "89oe6gjfewm5ne44y75.rest",
     "89sa.com",
     "8a4f3c8d93.com",
     "8a6cc3f77f.com",
@@ -1356,6 +1359,7 @@
     "9712446644.com",
     "9715e7fea4.com",
     "973e5a5a22.com",
+    "97zmyr4u3xrc4gfygo17.rest",
     "9869r9ozvocnifb55pe.cfd",
     "989d4c4ec9.com",
     "98d4403b02.com",
@@ -1548,6 +1552,7 @@
     "aarems.org",
     "aarulitzet.com",
     "aarzgcsyztgrs.site",
+    "aasnkfljjmfat.space",
     "aassplcyrapsm.space",
     "aaurpibxdpjju.site",
     "aavvsaqmktwmu.website",
@@ -2351,6 +2356,7 @@
     "adhub.media",
     "adhunt.net",
     "adhunter.media",
+    "adhvmdroulpif.website",
     "adikteev.com",
     "adimage.guardian.co.uk",
     "adimages.been.com",
@@ -2996,13 +3002,7 @@
     "adsb4trk.com",
     "adsbar.online",
     "adsbetnet.com",
-    "adsbigo.com",
-    "adsblockersentinel.info",
-    "adsbookie.com",
-    "adsboosters.xyz",
-    "adsbreak.com",
-    "adsbtrk.com",
-    "adsbuddy.net"
+    "adsbigo.com"
   ],
   "youtubeSelectors": {
     "skipButtons": [
